@@ -1,0 +1,10 @@
+requests
+python-dotenv
+praw
+bs4
+pytz
+Cython
+kafka-python == 2.0.2
+DrissionPage==4.0.5.6
+PyVirtualDisplay
+pytz

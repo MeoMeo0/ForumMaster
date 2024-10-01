@@ -1,0 +1,51 @@
+[
+    {
+        "use_proxy": 1,
+        "proxy": "192.168.143.101:4000"
+    },
+    {
+        "use_proxy": 0,
+        "proxy_post": "192.168.143.102:4000",
+        "proxy_link": "192.168.143.102:4000",
+        "use_cookie": 1,
+        "link": [
+            "https://www.otofun.net/whats-new/posts/12843013/"
+        ],
+        "cookies": [
+            {
+                "name": "xfa_csrf",
+                "value": "Vkqjcgp8SK8P7SgE",
+                "domain": "www.otofun.net",
+                "path": "/"
+            },
+            {
+                "name": "xfa_user",
+                "value": "856628%2CtmH_iHIrtyc9wR9Jo7c9qnEdlABaWNeYXIXswJvB",
+                "domain": "www.otofun.net",
+                "path": "/",
+                "expiration": 8841849156.843996
+            },
+            {
+                "name": "xfa_session",
+                "value": "XeLG2MIMqN04px5S2aZx6LLdvIXkKUuS",
+                "domain": "www.otofun.net",
+                "path": "/"
+            }
+        ]
+    },
+    {
+        "time_update": 16,
+        "time_start_1day_ago": 6,
+        "time_end_1day_ago": 5,
+        "time_start_7day_ago": 7,
+        "time_end_7day_ago": 6
+    },
+    {
+        "client_id": "iWcTNuCsL4XC1IIv975zjw",
+        "client_secret": "V3jkv2hSRP_YrRFyGzdeR34we8ZYIg",
+        "user_agent": "huutu26's ai security responder v0.1",
+        "password": "Ncs@2023",
+        "username": "huutu26"
+    },
+    {}
+]
